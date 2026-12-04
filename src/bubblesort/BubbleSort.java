@@ -15,6 +15,12 @@ public class BubbleSort {
         }
     }
 
+    /**
+     * Ordena un array de números enteros de mayor a menor.
+     *
+     * @param a Array de enteros que se desea ordenar.
+     */
+
     public static void bubbleSortDesc(int[] a) {
         int n = a.length - 1;
 
